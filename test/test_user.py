@@ -1,6 +1,8 @@
 import logging
-from testpack.model import User
+
 import pytest
+
+from testpack.model import User
 
 
 def test_user_creation():
